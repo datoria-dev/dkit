@@ -3,10 +3,10 @@
 **SQL, understood completely.**
 
 dkit is Datoria's SQL toolkit: one binary, built on a single parser, that every tool in the
-suite shares. Today that's `dkit fmt`, our free SQL formatter, and `dkit lint`, our linter —
-both parse your SQL completely across dozens of dialects (Snowflake, BigQuery, PostgreSQL,
-T-SQL, Spark, DuckDB and more) and can give it back exactly as you wrote it: whitespace,
-comments and casing included.
+suite shares. Today that's `dkit fmt`, our free SQL formatter — it parses your SQL completely
+across dozens of dialects (Snowflake, BigQuery, PostgreSQL, T-SQL, Spark, DuckDB and more) and
+can give it back exactly as you wrote it: whitespace, comments and casing included. More tools
+are coming.
 
 Install:
 
@@ -42,8 +42,7 @@ everything dkit understood, and failed to understand, about your project — eve
 didn't parse cleanly (with where it stopped), every include it couldn't resolve, every variable
 it couldn't find a value for. Most setup and config issues are answered by its output alone.
 
-If the problem is a `dkit fmt` or `dkit lint` bug — formatting that comes out wrong, or a lint
-rule that fires (or doesn't) when it shouldn't — please include:
+If the problem is a `dkit fmt` bug — formatting that comes out wrong — please include:
 
 - a minimal, reproducible SQL snippet: trim it down to the smallest input that still shows the
   problem, rather than pasting a whole file from a real project
